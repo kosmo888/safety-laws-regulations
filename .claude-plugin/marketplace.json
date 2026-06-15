@@ -1,0 +1,59 @@
+{
+  "name": "safety-laws-regulations",
+  "version": "1.1.0",
+  "description": "中国安全生产法律法规体系完整知识库 — 安全生产工程师的随身法规库 + 隐患查罚引擎",
+  "author": "kosmo888",
+  "license": "MIT",
+  "homepage": "https://github.com/kosmo888/safety-laws-regulations",
+  "repository": "https://github.com/kosmo888/safety-laws-regulations",
+  "keywords": [
+    "safety",
+    "laws",
+    "regulations",
+    "compliance",
+    "hazard",
+    "penalty",
+    "EHS",
+    "China",
+    "安全生产",
+    "法规"
+  ],
+  "categories": [
+    "productivity",
+    "legal",
+    "compliance"
+  ],
+  "platforms": [
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "language": [
+    "zh-CN",
+    "en"
+  ],
+  "skills": [
+    {
+      "name": "safety-laws-regulations",
+      "description": "Use when user asks about Chinese safety production laws, regulations, penalties, hazard identification, compliance requirements, accident reporting, or any safety-related legal questions.",
+      "triggers": [
+        "安全生产",
+        "安全法规",
+        "隐患",
+        "罚款",
+        "处罚",
+        "事故报告",
+        "特种作业",
+        "特种设备",
+        "尽职免责",
+        "重大隐患",
+        "危化品",
+        "有限空间",
+        "粉尘防爆",
+        "safety law",
+        "safety regulation",
+        "hazard penalty"
+      ]
+    }
+  ]
+}
