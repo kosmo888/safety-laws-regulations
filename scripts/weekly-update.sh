@@ -91,6 +91,38 @@ for url in npc_urls:
 print("DONE_STEP2")
 PYEOF
 
+
+# ============================================================
+# 2.5. 检索山东省地方性法规
+# ============================================================
+log "Step 2.5: 检索山东省应急管理厅和山东省人大..."
+
+python3 << 'PYEOF' 2>&1 | tee -a "$LOG_FILE"
+import urllib.request
+import urllib.error
+import re
+
+sd_urls = [
+    "http://yjgl.shandong.gov.cn/zwgk/zcfg/",
+    "http://www.sdrd.gov.cn/",
+]
+
+for url in sd_urls:
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            html = resp.read().decode("utf-8", errors="replace")
+            titles = re.findall(r'<a[^>]*>([^<]*(?:安全生产|条例|办法|规定|标准)[^<]*)</a>', html)
+            if titles:
+                print(f"FOUND_TITLES from {url}:")
+                for t in titles[:10]:
+                    print(f"  - {t.strip()}")
+    except Exception as e:
+        print(f"ERROR fetching {url}: {e}")
+
+print("DONE_STEP2.5")
+PYEOF
+
 # ============================================================
 # 3. 对比已有清单
 # ============================================================

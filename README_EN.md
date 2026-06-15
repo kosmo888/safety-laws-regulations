@@ -2,7 +2,7 @@
 
 [![skills.sh](https://skills.sh/b/kosmo888/safety-laws-regulations)](https://skills.sh/kosmo888/safety-laws-regulations)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Version](https://img.shields.io/badge/version-1.1.0-blue)]()
+[![Version](https://img.shields.io/badge/version-1.2.0-blue)]()
 
 > Complete knowledge base of Chinese safety production laws and regulations — A safety engineer's pocket legal library + hazard-to-penalty lookup engine
 
@@ -106,7 +106,7 @@ Every Monday at 9:00 AM, automatically checks the Ministry of Emergency Manageme
 
 | Version | Date | Changes |
 |---------|------|---------|
-| v1.1.0 | 2026-06-15 | Luban polish: README/EN, examples/, local regulation template (Shandong), marketplace.json |
+| v1.2.0 | 2026-06-15 | Luban polish: README/EN, examples/, local regulation template (Shandong), marketplace.json |
 | v1.0.0 | 2026-06-15 | Initial release: 15 laws + 18 regulations + 10 rules + 8 standards + hazard mapping + penalty lookup + industry modules |
 
 ## Contributing

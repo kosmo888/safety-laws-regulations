@@ -2,7 +2,7 @@
 
 [![skills.sh](https://skills.sh/b/kosmo888/safety-laws-regulations)](https://skills.sh/kosmo888/safety-laws-regulations)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Version](https://img.shields.io/badge/version-1.1.0-blue)]()
+[![Version](https://img.shields.io/badge/version-1.2.0-blue)]()
 
 > 中国安全生产法律法规体系完整知识库 — 安全生产工程师的随身法规库 + 隐患查罚引擎
 
@@ -125,7 +125,7 @@ safety-laws-regulations/
 
 | 版本 | 日期 | 变更 |
 |------|------|------|
-| v1.1.0 | 2026-06-15 | 鲁班精雕：新增 README/EN、examples/、地方性法规样板(山东)、marketplace.json |
+| v1.2.0 | 2026-06-15 | 鲁班精雕：新增 README/EN、examples/、地方性法规样板(山东)、marketplace.json |
 | v1.0.0 | 2026-06-15 | 初始版本：15部法律+18部行政法规+10部规章+8个国标+隐患映射+处罚速查+行业专项 |
 
 ## 贡献

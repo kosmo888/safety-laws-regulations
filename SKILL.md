@@ -1,7 +1,7 @@
 ---
 name: safety-laws-regulations
 description: Use when user asks about Chinese safety production laws, regulations, penalties, hazard identification, compliance, accident reporting, or any safety-related legal questions. Covers 15 laws, 18 regulations, 10 departmental rules, 8 national standards, hazard-to-penalty mapping with major hazard tags, penalty calculator, personal liability defense guide, special operations & equipment dual lookup, accident reporting timeline, and 5 industry-specific modules. Also use when user describes a safety hazard and needs applicable legal articles and fines.
-version: 1.1.0
+version: 1.2.0
 author: kosmo888
 license: MIT
 metadata:
@@ -44,6 +44,10 @@ metadata:
 - "发生事故后多长时间内必须上报？"
 - "瞒报事故的后果是什么？"
 
+**地方性法规：**
+- "山东要求哪些企业必须设安全总监？"
+- "山东省重大隐患报告时限是多少？"
+
 **行业专项：**
 - "危化品企业有哪些特殊要求？"
 - "建筑工地重大隐患怎么判定？"
@@ -63,7 +67,7 @@ references/
 ├── accident-reporting.md   # ★ 事故报告时效+调查程序
 ├── safety-fee-standards.md # 安全费用提取标准（按行业分档）
 ├── local/
-│   └── shandong.md          # 山东省地方性法规（样板）
+│   └── shandong.md          # ★ 山东省地方性法规（含安全总监、风险管控、隐患排查地方标准）
 ├── industry/
 │   ├── chemical.md         # 危化品专项
 │   ├── mining.md           # 矿山专项
@@ -193,6 +197,9 @@ references/
 - Telegram 推送更新简报
 
 ## 版本历史
+
+- v1.2.0 (2026-06-15)：周更任务增加山东省地方性法规检索源（省应急厅+省人大）；SKILL.md 补充地方性法规查询入口
+- v1.1.0 (2026-06-15)：鲁班精雕：新增 README/EN、examples/（3个案例）、地方性法规样板(山东)、marketplace.json、LICENSE
 
 - v1.1.0 (2026-06-15)：鲁班打磨C方案 — 新增 README.md、LICENSE、3个使用案例(examples/)、marketplace.json、skills.sh 徽章
 - v1.1.0 (2026-06-15)：鲁班精雕：新增 README/EN、examples/（3个案例）、地方性法规样板(山东)、marketplace.json、LICENSE
